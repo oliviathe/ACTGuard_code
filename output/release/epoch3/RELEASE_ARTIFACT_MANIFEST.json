@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "release_id": "epoch3",
+  "variants": [
+    "colab"
+  ],
+  "upload_artifacts": [
+    {
+      "path": "actguard_colab_epoch3.ipynb",
+      "size": 76574,
+      "sha256": "7b76e5941116f3b71ee0101ef8789dddc6fd242a73acefa2ee37e788a79595f6"
+    }
+  ]
+}

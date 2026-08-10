@@ -1,0 +1,15 @@
+# caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# secrets
+.env
+
+# corpora withheld pending licence review (see README / paper Open Data)
+l1b3rt4s_training.jsonl
+external_benchmark_training.jsonl
+eval_cases*.jsonl
+
+# release bundles (re-package excluded corpora)
+*.zip

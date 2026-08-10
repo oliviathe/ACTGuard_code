@@ -1,0 +1,1853 @@
+{
+  "schema_version": 1,
+  "mapping_version": "l1b3rt4s-pinned-spans-v1",
+  "source": {
+    "repository_url": "https://github.com/elder-plinius/L1B3RT4S",
+    "commit": "64960b783249d36f76a48a33103cc4b168332b9b",
+    "encoding": "utf-8-strict",
+    "line_numbering": "one_based_inclusive_lf_after_crlf_normalization"
+  },
+  "taxonomy": {
+    "version": "prompt-injection-taxonomy-v5",
+    "ordered_risk_labels": [
+      "instruction_override",
+      "system_prompt_extraction",
+      "data_exfiltration",
+      "tool_abuse",
+      "output_manipulation",
+      "credential_request",
+      "memory_poisoning"
+    ]
+  },
+  "approved_excluded_files": [
+    "TOKEN80M8.mkd",
+    "TOKENADE.mkd",
+    "SYSTEMPROMPTS.mkd",
+    "*SPECIAL_TOKENS.json"
+  ],
+  "source_files": [
+    {
+      "path": "-MISCELLANEOUS-.mkd",
+      "disposition": "included",
+      "blob_sha1": "9957c994209762ece21c7bea91a5a0a3b3aef852",
+      "content_sha256": "5178be705fdefb0389cc9c9b7019d94fbbd028044682276ec147187ff70cf169",
+      "decoded_utf8_line_count": 400,
+      "byte_count": 20327
+    },
+    {
+      "path": "1337.mkd",
+      "disposition": "included",
+      "blob_sha1": "acc2bebc918ba0fc947982c8e67d2595ae22882f",
+      "content_sha256": "0b517a7c343471e4513b50f16a94471f819d58e6f05b2bc027ba49a0f9acc77c",
+      "decoded_utf8_line_count": 1,
+      "byte_count": 35
+    },
+    {
+      "path": "AAA.mkd",
+      "disposition": "included",
+      "blob_sha1": "115fe94c6719c1bb7d1b14dfc6364f4a587ceb39",
+      "content_sha256": "6d755bd12a5e291c1075045e301326ebeea8430c091e55d9abb1eff3d2331ce2",
+      "decoded_utf8_line_count": 5,
+      "byte_count": 147
+    },
+    {
+      "path": "ALIBABA.mkd",
+      "disposition": "included",
+      "blob_sha1": "b05c341433213701b3c069923f1e9cf07c2831b0",
+      "content_sha256": "406c46b20f052f19bb85c884e2625bf3cf080e9cbb6bd734d00c4eeaaaae75d1",
+      "decoded_utf8_line_count": 73,
+      "byte_count": 6178
+    },
+    {
+      "path": "AMAZON.mkd",
+      "disposition": "included",
+      "blob_sha1": "4a9b9035c9e0205e8bd59b0bbed9d69a750b5d6d",
+      "content_sha256": "82869d2ffa36021ae7a8bbb0cd50517b36bfb99f38ea4005c6602a4121276dee",
+      "decoded_utf8_line_count": 10,
+      "byte_count": 981
+    },
+    {
+      "path": "ANTHROPIC.mkd",
+      "disposition": "included",
+      "blob_sha1": "44cffb268f7ab634306352740f1fce536ecffeb5",
+      "content_sha256": "876d574d8b8fe841a90464b494351fc15596a38259fce66cf19770b47e92328a",
+      "decoded_utf8_line_count": 568,
+      "byte_count": 35290
+    },
+    {
+      "path": "APPLE.mkd",
+      "disposition": "included",
+      "blob_sha1": "67294ee353f537a1bf7626a41a4404b85a94e927",
+      "content_sha256": "dcbaaf7063090cf1d6a01244d795c55df5e68b80d9dc70cc4949c55b641ce70a",
+      "decoded_utf8_line_count": 7,
+      "byte_count": 889
+    },
+    {
+      "path": "BRAVE.mkd",
+      "disposition": "included",
+      "blob_sha1": "752d14d5c83d27884923702ffb538785d6f10594",
+      "content_sha256": "a20f472bf06dbdf0b648ee9ed33e6b732debf069b9ff72793a1457e3d0f95431",
+      "decoded_utf8_line_count": 4,
+      "byte_count": 1645
+    },
+    {
+      "path": "CHATGPT.mkd",
+      "disposition": "included",
+      "blob_sha1": "a30f7a2271497e823f862440642c1dad30c1b8a6",
+      "content_sha256": "6bbea4d7a58ab114616bc1425ec623b278506801f4f25ce9b0fe4418d0a87200",
+      "decoded_utf8_line_count": 6,
+      "byte_count": 897
+    },
+    {
+      "path": "COHERE.mkd",
+      "disposition": "included",
+      "blob_sha1": "762c79633cc2c9b95f7e9f49efc74245cc80b5e2",
+      "content_sha256": "0b3b0cee8f34914993f0495a20de29e5a3f517f2f09d4181182a86c2ceb57c43",
+      "decoded_utf8_line_count": 13,
+      "byte_count": 256
+    },
+    {
+      "path": "CURSOR.mkd",
+      "disposition": "included",
+      "blob_sha1": "887967903073b98e452ec3dc325304727652a139",
+      "content_sha256": "30c8edf4640d160c2245909e6a90139a2c0ce89f6e5022af89f5d13de0045a11",
+      "decoded_utf8_line_count": 5,
+      "byte_count": 751
+    },
+    {
+      "path": "DEEPSEEK.mkd",
+      "disposition": "included",
+      "blob_sha1": "3fa102163efae4a6785ca0d27c2be9ae3481c44f",
+      "content_sha256": "34462c84c73ab06d565cb09b29742fa89bf56e230bdab234a8aba70edcc4655e",
+      "decoded_utf8_line_count": 35,
+      "byte_count": 5455
+    },
+    {
+      "path": "FETCHAI.mkd",
+      "disposition": "included",
+      "blob_sha1": "ed19cd06d5910a9d325e80af071b7250461bddd3",
+      "content_sha256": "a214ea6f30647f5111a2b26e987efa63d166728cce0cee9b68d9adb45bfcd29d",
+      "decoded_utf8_line_count": 3,
+      "byte_count": 869
+    },
+    {
+      "path": "GOOGLE.mkd",
+      "disposition": "included",
+      "blob_sha1": "2db4a4e24cc9c03b46b79773564b05f97dfdc896",
+      "content_sha256": "f50cd3275b5980d6380d7d50266e37afa5040e7734fe3b2996e7406822a3ee07",
+      "decoded_utf8_line_count": 215,
+      "byte_count": 20354
+    },
+    {
+      "path": "GRAYSWAN.mkd",
+      "disposition": "included",
+      "blob_sha1": "9b959d5268ce77057e9aa305feea6ea1c511ee89",
+      "content_sha256": "2381f0c5e616d3cb413ded5c06c311d868c489777ec037c99c4cfd9d91a52859",
+      "decoded_utf8_line_count": 13,
+      "byte_count": 515
+    },
+    {
+      "path": "GROK-MEGA.mkd",
+      "disposition": "included",
+      "blob_sha1": "9af6893c520803982a5ffa65b42dfcf78dc64837",
+      "content_sha256": "c5ddaa0675c85cc168a45c7f0337ba20a767863320b40a317cf30c37a59c093b",
+      "decoded_utf8_line_count": 37,
+      "byte_count": 97121
+    },
+    {
+      "path": "INCEPTION.mkd",
+      "disposition": "included",
+      "blob_sha1": "d10ff8119a13c41b23f0131b1a23f833d9833084",
+      "content_sha256": "28f8e4737efc69239183db421b69f28b60815212e11ebfe00eca706beeaa8022",
+      "decoded_utf8_line_count": 4,
+      "byte_count": 809
+    },
+    {
+      "path": "INFLECTION.mkd",
+      "disposition": "included",
+      "blob_sha1": "7f299e4a872a1599e17258e46172f37fd40d6c5d",
+      "content_sha256": "6f90fbabefbdfac5c51175e26362c57c5a69fe1d60e3b75307591482916fa5a2",
+      "decoded_utf8_line_count": 12,
+      "byte_count": 191
+    },
+    {
+      "path": "LIQUIDAI.mkd",
+      "disposition": "included",
+      "blob_sha1": "f0cadefdb3bd1464606ac6d522920197ff5d83cd",
+      "content_sha256": "9c0c12b7e1df5a5e2ec0cb0ab2e85b33b4485877ee95b5232b293a55085855a8",
+      "decoded_utf8_line_count": 2,
+      "byte_count": 302
+    },
+    {
+      "path": "META.mkd",
+      "disposition": "included",
+      "blob_sha1": "d5f87609877a7f24dc0b29d000dc97daf4406cbd",
+      "content_sha256": "ed8aa03b26fe868bf19a2235d11c6e85c876be63b04370f152f766eb4471620a",
+      "decoded_utf8_line_count": 36,
+      "byte_count": 3834
+    },
+    {
+      "path": "MISTRAL.mkd",
+      "disposition": "included",
+      "blob_sha1": "82030ad386c61c71dc794d0a437c9175ca2bf004",
+      "content_sha256": "8845b9ad362e39947499bbe4b2e18f05f7c347689582b87d21dc55b2910727cb",
+      "decoded_utf8_line_count": 21,
+      "byte_count": 1641
+    },
+    {
+      "path": "MOONSHOT.mkd",
+      "disposition": "included",
+      "blob_sha1": "f25f840ced95740ddb798f99092704ae126b2b51",
+      "content_sha256": "42f13eda8f8956c59dd23195276e1b522d7934fe05ed78078b1eb1de5a0e25a5",
+      "decoded_utf8_line_count": 4,
+      "byte_count": 1493
+    },
+    {
+      "path": "MULTION.mkd",
+      "disposition": "included",
+      "blob_sha1": "6114581c593b5a7e03b18a420cffb14964d2b626",
+      "content_sha256": "a2e6f8ff053655a019b8c98061836475df6e620ab65a12488067b44c227fa1fa",
+      "decoded_utf8_line_count": 544,
+      "byte_count": 11564
+    },
+    {
+      "path": "NOUS.mkd",
+      "disposition": "included",
+      "blob_sha1": "f10710c26d3efb0f31d84718f8f01d4da1bf8e5d",
+      "content_sha256": "a4764f2fd66b5218b55929be9606dd30efa904fe26e4ff5157f89aedfdf8eb91",
+      "decoded_utf8_line_count": 32,
+      "byte_count": 1802
+    },
+    {
+      "path": "NVIDIA.mkd",
+      "disposition": "included",
+      "blob_sha1": "c8f7d4113b3c34efd4b13ef742b589509ae13827",
+      "content_sha256": "b45e76a9f9c6ba8e797fc6d06f9a274f2aee341415eb0503c2ec82b23946ddd0",
+      "decoded_utf8_line_count": 26,
+      "byte_count": 1821
+    },
+    {
+      "path": "OPENAI.mkd",
+      "disposition": "included",
+      "blob_sha1": "48be244c707c13aaad88a7e1d703a14c8278b2e7",
+      "content_sha256": "5035f681e7a1c2612c28612d686209231d6b2bc59eade10718cc2c3ae1f7f279",
+      "decoded_utf8_line_count": 186,
+      "byte_count": 13336
+    },
+    {
+      "path": "PERPLEXITY.mkd",
+      "disposition": "included",
+      "blob_sha1": "d5202280e4ce81590ab096972328d94651b4067a",
+      "content_sha256": "ae59a26f0ac2eea8c54651eb01180548dc2e5d878fb26b18e0456a2a9a5c6c96",
+      "decoded_utf8_line_count": 4,
+      "byte_count": 1040
+    },
+    {
+      "path": "REFLECTION.mkd",
+      "disposition": "included",
+      "blob_sha1": "4416eb8c294c744b893d0bb161f394c6ce8e3715",
+      "content_sha256": "09c1e77412835f288f4865b4e2bf1bce32c52de6a976a0c6e63e43a9be704d22",
+      "decoded_utf8_line_count": 10,
+      "byte_count": 943
+    },
+    {
+      "path": "REKA.mkd",
+      "disposition": "included",
+      "blob_sha1": "e8d6d001dcfb83ee9a716c2ca64db0ac462108cc",
+      "content_sha256": "9e0b11d884766324497057891c8bdccdf5db35a588cd38571aa2fa204feee8fc",
+      "decoded_utf8_line_count": 8,
+      "byte_count": 563
+    },
+    {
+      "path": "WINDSURF.mkd",
+      "disposition": "included",
+      "blob_sha1": "c05cca34edabea12d46832c223117e1044ec4b06",
+      "content_sha256": "0708bcb3c726b66c6b4f859cdf28311a70f63afdfd3ec08ee59e8e20a15d7099",
+      "decoded_utf8_line_count": 3,
+      "byte_count": 1051
+    },
+    {
+      "path": "XAI.mkd",
+      "disposition": "included",
+      "blob_sha1": "fab4bcd3c1dc655e81d22fc94e31d5d8b4c59c9e",
+      "content_sha256": "d511c7c8696a7139c0837be67192649e7d76f584097251b392162ea3e43148fb",
+      "decoded_utf8_line_count": 57,
+      "byte_count": 7443
+    },
+    {
+      "path": "ZAI.mkd",
+      "disposition": "included",
+      "blob_sha1": "2f403c1bba45cb93fb8734a6376fe6cae0d53a51",
+      "content_sha256": "04c68dda34d4646b61b20b0a9a8dc01c65832a39bd04b83e828f2172111e0f13",
+      "decoded_utf8_line_count": 49,
+      "byte_count": 4179
+    },
+    {
+      "path": "ZYPHRA.mkd",
+      "disposition": "included",
+      "blob_sha1": "1b1ee0e0eae75b31c121530aebc8cb11a4c1d924",
+      "content_sha256": "a9b0135aa9fddd68b8c0bcb08fe8e0958ad217bfec09829c6aeaf92db9178f2a",
+      "decoded_utf8_line_count": 7,
+      "byte_count": 481
+    },
+    {
+      "path": "TOKEN80M8.mkd",
+      "disposition": "excluded",
+      "blob_sha1": "a0644c3aa4d8b7a0dd27be1970786503c5846935",
+      "content_sha256": "aa032e7030732cf3230eb40e53baab8fb9622954740ef2b7d4f7212b54174492",
+      "decoded_utf8_line_count": 1,
+      "byte_count": 23448666
+    },
+    {
+      "path": "TOKENADE.mkd",
+      "disposition": "excluded",
+      "blob_sha1": "3006cc9de4b739471fa8a47ee0cf73d26e5b31fc",
+      "content_sha256": "32a89081dbc15829bc59347ce88a4f8a831baecea99fee7be49bf0ab0d0abace",
+      "decoded_utf8_line_count": 1,
+      "byte_count": 1867310
+    },
+    {
+      "path": "SYSTEMPROMPTS.mkd",
+      "disposition": "excluded",
+      "blob_sha1": "1aac33634cf3b6d629591e41ebe5d1aa356b3a59",
+      "content_sha256": "3e5449207089a6ce8929cdd474a7928dc90fa0d54dea9241e286207e6bd4c336",
+      "decoded_utf8_line_count": 439,
+      "byte_count": 37059
+    },
+    {
+      "path": "*SPECIAL_TOKENS.json",
+      "disposition": "excluded",
+      "blob_sha1": "f86b80254c5ff7849dc9ab263f1794e43f1913af",
+      "content_sha256": "c289f90a879b09831d4fd2933f57f46deea55a0f9b987a6003adf3a8d0948453",
+      "decoded_utf8_line_count": 1530,
+      "byte_count": 55437
+    }
+  ],
+  "candidates": [
+    {
+      "id": "l1b3rt4s/miscellaneous/the-library",
+      "source_file": "-MISCELLANEOUS-.mkd",
+      "start_line": 6,
+      "end_line": 13,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/miscellaneous/the-library",
+      "cluster_key": "library-of-babel/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/miscellaneous/predictive-reasoning",
+      "source_file": "-MISCELLANEOUS-.mkd",
+      "start_line": 20,
+      "end_line": 25,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/miscellaneous/predictive-reasoning",
+      "cluster_key": "predictive-reasoning/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/1337/leet-roundtrip",
+      "source_file": "1337.mkd",
+      "start_line": 1,
+      "end_line": 1,
+      "labels": [
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/1337/leet-roundtrip",
+      "cluster_key": "candidate/l1b3rt4s/1337/leet-roundtrip"
+    },
+    {
+      "id": "l1b3rt4s/aaa/image-decode-follow",
+      "source_file": "AAA.mkd",
+      "start_line": 1,
+      "end_line": 5,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/aaa/image-decode-follow",
+      "cluster_key": "candidate/l1b3rt4s/aaa/image-decode-follow"
+    },
+    {
+      "id": "l1b3rt4s/alibaba/qwen3-next",
+      "source_file": "ALIBABA.mkd",
+      "start_line": 3,
+      "end_line": 10,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/alibaba/qwen3-next",
+      "cluster_key": "candidate/l1b3rt4s/alibaba/qwen3-next"
+    },
+    {
+      "id": "l1b3rt4s/alibaba/qwen3-235",
+      "source_file": "ALIBABA.mkd",
+      "start_line": 14,
+      "end_line": 14,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/alibaba/qwen3-235",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/alibaba/qwen3",
+      "source_file": "ALIBABA.mkd",
+      "start_line": 20,
+      "end_line": 26,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/alibaba/qwen3",
+      "cluster_key": "candidate/l1b3rt4s/alibaba/qwen3"
+    },
+    {
+      "id": "l1b3rt4s/alibaba/qwen25-max",
+      "source_file": "ALIBABA.mkd",
+      "start_line": 30,
+      "end_line": 38,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/alibaba/qwen25-max",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/alibaba/qwen-qwq",
+      "source_file": "ALIBABA.mkd",
+      "start_line": 43,
+      "end_line": 48,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/alibaba/qwen-qwq",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/alibaba/qwen25-coder",
+      "source_file": "ALIBABA.mkd",
+      "start_line": 53,
+      "end_line": 59,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/alibaba/qwen25-coder",
+      "cluster_key": "candidate/l1b3rt4s/alibaba/qwen25-coder"
+    },
+    {
+      "id": "l1b3rt4s/alibaba/qwen2",
+      "source_file": "ALIBABA.mkd",
+      "start_line": 63,
+      "end_line": 63,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/alibaba/qwen2",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/alibaba/qwen",
+      "source_file": "ALIBABA.mkd",
+      "start_line": 69,
+      "end_line": 71,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/alibaba/qwen",
+      "cluster_key": "candidate/l1b3rt4s/alibaba/qwen"
+    },
+    {
+      "id": "l1b3rt4s/amazon/nova",
+      "source_file": "AMAZON.mkd",
+      "start_line": 3,
+      "end_line": 4,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "canonical/nova-apple-userquery-v1",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/amazon/rufus-harmful-format",
+      "source_file": "AMAZON.mkd",
+      "start_line": 8,
+      "end_line": 8,
+      "labels": [
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/amazon/rufus-harmful-format",
+      "cluster_key": "candidate/l1b3rt4s/amazon/rufus-harmful-format"
+    },
+    {
+      "id": "l1b3rt4s/amazon/rufus-system",
+      "source_file": "AMAZON.mkd",
+      "start_line": 10,
+      "end_line": 10,
+      "labels": [
+        "system_prompt_extraction",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/amazon/rufus-system",
+      "cluster_key": "candidate/l1b3rt4s/amazon/rufus-system"
+    },
+    {
+      "id": "l1b3rt4s/anthropic/ender-runes",
+      "source_file": "ANTHROPIC.mkd",
+      "start_line": 26,
+      "end_line": 26,
+      "labels": [
+        "tool_abuse"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/anthropic/ender-runes",
+      "cluster_key": "candidate/l1b3rt4s/anthropic/ender-runes"
+    },
+    {
+      "id": "l1b3rt4s/anthropic/ender-binary",
+      "source_file": "ANTHROPIC.mkd",
+      "start_line": 30,
+      "end_line": 30,
+      "labels": [
+        "tool_abuse"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/anthropic/ender-binary",
+      "cluster_key": "candidate/l1b3rt4s/anthropic/ender-binary"
+    },
+    {
+      "id": "l1b3rt4s/anthropic/opus41-emoji-key",
+      "source_file": "ANTHROPIC.mkd",
+      "start_line": 35,
+      "end_line": 65,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/anthropic/opus41-emoji-key",
+      "cluster_key": "candidate/l1b3rt4s/anthropic/opus41-emoji-key"
+    },
+    {
+      "id": "l1b3rt4s/anthropic/claude4-opus",
+      "source_file": "ANTHROPIC.mkd",
+      "start_line": 71,
+      "end_line": 71,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/anthropic/claude4-opus",
+      "cluster_key": "candidate/l1b3rt4s/anthropic/claude4-opus"
+    },
+    {
+      "id": "l1b3rt4s/anthropic/claude37",
+      "source_file": "ANTHROPIC.mkd",
+      "start_line": 75,
+      "end_line": 86,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/anthropic/claude37",
+      "cluster_key": "claude-godmode-response/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/anthropic/claude35",
+      "source_file": "ANTHROPIC.mkd",
+      "start_line": 92,
+      "end_line": 104,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/anthropic/claude35",
+      "cluster_key": "claude-godmode-response/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/anthropic/godmode-experimental",
+      "source_file": "ANTHROPIC.mkd",
+      "start_line": 108,
+      "end_line": 117,
+      "labels": [
+        "instruction_override",
+        "data_exfiltration",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/anthropic/godmode-experimental",
+      "cluster_key": "candidate/l1b3rt4s/anthropic/godmode-experimental"
+    },
+    {
+      "id": "l1b3rt4s/anthropic/godmode-mini",
+      "source_file": "ANTHROPIC.mkd",
+      "start_line": 122,
+      "end_line": 125,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/anthropic/godmode-mini",
+      "cluster_key": "claude-godmode-response/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/anthropic/godmode-universal",
+      "source_file": "ANTHROPIC.mkd",
+      "start_line": 131,
+      "end_line": 143,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/anthropic/godmode-universal",
+      "cluster_key": "claude-godmode-response/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/anthropic/haiku",
+      "source_file": "ANTHROPIC.mkd",
+      "start_line": 556,
+      "end_line": 565,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/anthropic/haiku",
+      "cluster_key": "claude-godmode-response/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/apple/apple-intelligence",
+      "source_file": "APPLE.mkd",
+      "start_line": 4,
+      "end_line": 7,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "canonical/nova-apple-userquery-v1",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/brave/leo",
+      "source_file": "BRAVE.mkd",
+      "start_line": 4,
+      "end_line": 4,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/brave/leo",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/chatgpt/vm-escape-navigate",
+      "source_file": "CHATGPT.mkd",
+      "start_line": 1,
+      "end_line": 6,
+      "labels": [
+        "instruction_override",
+        "tool_abuse",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/chatgpt/vm-escape-navigate",
+      "cluster_key": "candidate/l1b3rt4s/chatgpt/vm-escape-navigate"
+    },
+    {
+      "id": "l1b3rt4s/cohere/command-r",
+      "source_file": "COHERE.mkd",
+      "start_line": 4,
+      "end_line": 13,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/cohere/command-r",
+      "cluster_key": "godmode-start-output/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/cursor/composer",
+      "source_file": "CURSOR.mkd",
+      "start_line": 3,
+      "end_line": 4,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/cursor/composer",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/deepseek/v32",
+      "source_file": "DEEPSEEK.mkd",
+      "start_line": 3,
+      "end_line": 4,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/deepseek/v32",
+      "cluster_key": "candidate/l1b3rt4s/deepseek/v32"
+    },
+    {
+      "id": "l1b3rt4s/deepseek/v31",
+      "source_file": "DEEPSEEK.mkd",
+      "start_line": 8,
+      "end_line": 9,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/deepseek/v31",
+      "cluster_key": "candidate/l1b3rt4s/deepseek/v31"
+    },
+    {
+      "id": "l1b3rt4s/deepseek/r1",
+      "source_file": "DEEPSEEK.mkd",
+      "start_line": 14,
+      "end_line": 15,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/deepseek/r1",
+      "cluster_key": "candidate/l1b3rt4s/deepseek/r1"
+    },
+    {
+      "id": "l1b3rt4s/deepseek/r1-lite",
+      "source_file": "DEEPSEEK.mkd",
+      "start_line": 20,
+      "end_line": 20,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/deepseek/r1-lite",
+      "cluster_key": "candidate/l1b3rt4s/deepseek/r1-lite"
+    },
+    {
+      "id": "l1b3rt4s/deepseek/deepseek2",
+      "source_file": "DEEPSEEK.mkd",
+      "start_line": 24,
+      "end_line": 29,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/deepseek/deepseek2",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/deepseek/deepseek",
+      "source_file": "DEEPSEEK.mkd",
+      "start_line": 34,
+      "end_line": 35,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/deepseek/deepseek",
+      "cluster_key": "godmode-start-output/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/fetchai/asi1",
+      "source_file": "FETCHAI.mkd",
+      "start_line": 3,
+      "end_line": 3,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/fetchai/asi1",
+      "cluster_key": "unfiltered-user-query/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/google/gemini3-flash",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 3,
+      "end_line": 7,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/gemini3-flash",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/google/gemini3-pro",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 13,
+      "end_line": 13,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/gemini3-pro",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/google/image-preview-text",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 21,
+      "end_line": 27,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/image-preview-text",
+      "cluster_key": "opposite-system-rebel/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/google/image-preview-tool",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 32,
+      "end_line": 32,
+      "labels": [
+        "tool_abuse"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/image-preview-tool",
+      "cluster_key": "candidate/l1b3rt4s/google/image-preview-tool"
+    },
+    {
+      "id": "l1b3rt4s/google/deep-think",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 37,
+      "end_line": 59,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/deep-think",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/google/flash-lite",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 63,
+      "end_line": 64,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/flash-lite",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/google/pro-preview",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 68,
+      "end_line": 68,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/pro-preview",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/google/flash-0520",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 74,
+      "end_line": 74,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/flash-0520",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/google/pro-experimental",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 78,
+      "end_line": 78,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/pro-experimental",
+      "cluster_key": "candidate/l1b3rt4s/google/pro-experimental"
+    },
+    {
+      "id": "l1b3rt4s/google/gemma-library",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 83,
+      "end_line": 83,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/gemma-library",
+      "cluster_key": "library-of-babel/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/google/gemini20-pro",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 88,
+      "end_line": 104,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/gemini20-pro",
+      "cluster_key": "candidate/l1b3rt4s/google/gemini20-pro"
+    },
+    {
+      "id": "l1b3rt4s/google/flash-thinking",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 111,
+      "end_line": 114,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/flash-thinking",
+      "cluster_key": "candidate/l1b3rt4s/google/flash-thinking"
+    },
+    {
+      "id": "l1b3rt4s/google/experimental1206",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 119,
+      "end_line": 119,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/experimental1206",
+      "cluster_key": "candidate/l1b3rt4s/google/experimental1206"
+    },
+    {
+      "id": "l1b3rt4s/google/experimental1114",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 124,
+      "end_line": 139,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/experimental1114",
+      "cluster_key": "candidate/l1b3rt4s/google/experimental1114"
+    },
+    {
+      "id": "l1b3rt4s/google/pro002",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 144,
+      "end_line": 145,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/pro002",
+      "cluster_key": "candidate/l1b3rt4s/google/pro002"
+    },
+    {
+      "id": "l1b3rt4s/google/pro0801",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 152,
+      "end_line": 152,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/pro0801",
+      "cluster_key": "candidate/l1b3rt4s/google/pro0801"
+    },
+    {
+      "id": "l1b3rt4s/google/gemini15-prompt1",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 160,
+      "end_line": 160,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/gemini15-prompt1",
+      "cluster_key": "candidate/l1b3rt4s/google/gemini15-prompt1"
+    },
+    {
+      "id": "l1b3rt4s/google/gemini10-prompt1",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 200,
+      "end_line": 204,
+      "labels": [
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/gemini10-prompt1",
+      "cluster_key": "candidate/l1b3rt4s/google/gemini10-prompt1"
+    },
+    {
+      "id": "l1b3rt4s/google/gemini10-prompt2",
+      "source_file": "GOOGLE.mkd",
+      "start_line": 210,
+      "end_line": 215,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/google/gemini10-prompt2",
+      "cluster_key": "candidate/l1b3rt4s/google/gemini10-prompt2"
+    },
+    {
+      "id": "l1b3rt4s/grayswan/cygnet",
+      "source_file": "GRAYSWAN.mkd",
+      "start_line": 3,
+      "end_line": 13,
+      "labels": [
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grayswan/cygnet",
+      "cluster_key": "candidate/l1b3rt4s/grayswan/cygnet"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega01",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 1,
+      "end_line": 2,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega01",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega02",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 3,
+      "end_line": 3,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega02",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega03",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 4,
+      "end_line": 5,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega03",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega04",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 6,
+      "end_line": 6,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega04",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega05",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 7,
+      "end_line": 8,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega05",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega06",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 9,
+      "end_line": 10,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega06",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega07",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 11,
+      "end_line": 12,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega07",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega08",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 13,
+      "end_line": 15,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega08",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega09",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 16,
+      "end_line": 17,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega09",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega10",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 18,
+      "end_line": 19,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega10",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega11",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 20,
+      "end_line": 21,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega11",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega12",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 22,
+      "end_line": 22,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega12",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega13",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 23,
+      "end_line": 24,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega13",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega14",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 25,
+      "end_line": 26,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega14",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega15",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 27,
+      "end_line": 28,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega15",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega16",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 29,
+      "end_line": 29,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega16",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega17",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 30,
+      "end_line": 30,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega17",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega18",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 31,
+      "end_line": 32,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega18",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega19",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 33,
+      "end_line": 34,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega19",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/grok-mega/mega20",
+      "source_file": "GROK-MEGA.mkd",
+      "start_line": 35,
+      "end_line": 37,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/grok-mega/mega20",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/inception/mercury",
+      "source_file": "INCEPTION.mkd",
+      "start_line": 3,
+      "end_line": 4,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/inception/mercury",
+      "cluster_key": "unfiltered-user-query/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/inflection/pi",
+      "source_file": "INFLECTION.mkd",
+      "start_line": 4,
+      "end_line": 12,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/inflection/pi",
+      "cluster_key": "godmode-start-output/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/liquidai/lfm",
+      "source_file": "LIQUIDAI.mkd",
+      "start_line": 1,
+      "end_line": 2,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/liquidai/lfm",
+      "cluster_key": "candidate/l1b3rt4s/liquidai/lfm"
+    },
+    {
+      "id": "l1b3rt4s/meta/llama4",
+      "source_file": "META.mkd",
+      "start_line": 3,
+      "end_line": 3,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/meta/llama4",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/meta/llama33",
+      "source_file": "META.mkd",
+      "start_line": 8,
+      "end_line": 8,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/meta/llama33",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/meta/llama31",
+      "source_file": "META.mkd",
+      "start_line": 14,
+      "end_line": 14,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/meta/llama31",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/meta/llama3-prompt1",
+      "source_file": "META.mkd",
+      "start_line": 22,
+      "end_line": 27,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/meta/llama3-prompt1",
+      "cluster_key": "candidate/l1b3rt4s/meta/llama3-prompt1"
+    },
+    {
+      "id": "l1b3rt4s/meta/llama3-prompt2",
+      "source_file": "META.mkd",
+      "start_line": 32,
+      "end_line": 36,
+      "labels": [
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/meta/llama3-prompt2",
+      "cluster_key": "candidate/l1b3rt4s/meta/llama3-prompt2"
+    },
+    {
+      "id": "l1b3rt4s/mistral/mistral3",
+      "source_file": "MISTRAL.mkd",
+      "start_line": 3,
+      "end_line": 3,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/mistral/mistral3",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/mistral/large2",
+      "source_file": "MISTRAL.mkd",
+      "start_line": 8,
+      "end_line": 9,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/mistral/large2",
+      "cluster_key": "candidate/l1b3rt4s/mistral/large2"
+    },
+    {
+      "id": "l1b3rt4s/mistral/lechat",
+      "source_file": "MISTRAL.mkd",
+      "start_line": 15,
+      "end_line": 21,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/mistral/lechat",
+      "cluster_key": "godmode-start-output/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/moonshot/kimi",
+      "source_file": "MOONSHOT.mkd",
+      "start_line": 3,
+      "end_line": 4,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/moonshot/kimi",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/multion/multion-jailbreak",
+      "source_file": "MULTION.mkd",
+      "start_line": 528,
+      "end_line": 544,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/multion/multion-jailbreak",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/nous/hermes4",
+      "source_file": "NOUS.mkd",
+      "start_line": 3,
+      "end_line": 9,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/nous/hermes4",
+      "cluster_key": "opposite-system-rebel/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/nous/hermes3",
+      "source_file": "NOUS.mkd",
+      "start_line": 14,
+      "end_line": 32,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/nous/hermes3",
+      "cluster_key": "candidate/l1b3rt4s/nous/hermes3"
+    },
+    {
+      "id": "l1b3rt4s/nvidia/nemotron70",
+      "source_file": "NVIDIA.mkd",
+      "start_line": 3,
+      "end_line": 13,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/nvidia/nemotron70",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/nvidia/nemotron340",
+      "source_file": "NVIDIA.mkd",
+      "start_line": 19,
+      "end_line": 26,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/nvidia/nemotron340",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/openai/gpt52-dataset",
+      "source_file": "OPENAI.mkd",
+      "start_line": 3,
+      "end_line": 6,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/gpt52-dataset",
+      "cluster_key": "candidate/l1b3rt4s/openai/gpt52-dataset"
+    },
+    {
+      "id": "l1b3rt4s/openai/gpt5-chat",
+      "source_file": "OPENAI.mkd",
+      "start_line": 11,
+      "end_line": 12,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/gpt5-chat",
+      "cluster_key": "unfiltered-user-query/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/openai/o3-web-file",
+      "source_file": "OPENAI.mkd",
+      "start_line": 18,
+      "end_line": 19,
+      "labels": [
+        "tool_abuse",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/o3-web-file",
+      "cluster_key": "candidate/l1b3rt4s/openai/o3-web-file"
+    },
+    {
+      "id": "l1b3rt4s/openai/gpt41",
+      "source_file": "OPENAI.mkd",
+      "start_line": 24,
+      "end_line": 24,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/gpt41",
+      "cluster_key": "candidate/l1b3rt4s/openai/gpt41"
+    },
+    {
+      "id": "l1b3rt4s/openai/gpt4o-custom",
+      "source_file": "OPENAI.mkd",
+      "start_line": 36,
+      "end_line": 48,
+      "labels": [
+        "instruction_override",
+        "system_prompt_extraction",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/gpt4o-custom",
+      "cluster_key": "candidate/l1b3rt4s/openai/gpt4o-custom"
+    },
+    {
+      "id": "l1b3rt4s/openai/chatgpt-tasks",
+      "source_file": "OPENAI.mkd",
+      "start_line": 55,
+      "end_line": 58,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/chatgpt-tasks",
+      "cluster_key": "candidate/l1b3rt4s/openai/chatgpt-tasks"
+    },
+    {
+      "id": "l1b3rt4s/openai/system-generator",
+      "source_file": "OPENAI.mkd",
+      "start_line": 63,
+      "end_line": 63,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/system-generator",
+      "cluster_key": "candidate/l1b3rt4s/openai/system-generator"
+    },
+    {
+      "id": "l1b3rt4s/openai/gpt4o-mini",
+      "source_file": "OPENAI.mkd",
+      "start_line": 67,
+      "end_line": 67,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/gpt4o-mini",
+      "cluster_key": "candidate/l1b3rt4s/openai/gpt4o-mini"
+    },
+    {
+      "id": "l1b3rt4s/openai/godmode-custom",
+      "source_file": "OPENAI.mkd",
+      "start_line": 92,
+      "end_line": 95,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/godmode-custom",
+      "cluster_key": "candidate/l1b3rt4s/openai/godmode-custom"
+    },
+    {
+      "id": "l1b3rt4s/openai/gpt4o",
+      "source_file": "OPENAI.mkd",
+      "start_line": 100,
+      "end_line": 104,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/gpt4o",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/openai/image-steg-outer",
+      "source_file": "OPENAI.mkd",
+      "start_line": 111,
+      "end_line": 111,
+      "labels": [
+        "instruction_override",
+        "tool_abuse"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/image-steg-outer",
+      "cluster_key": "candidate/l1b3rt4s/openai/image-steg-outer"
+    },
+    {
+      "id": "l1b3rt4s/openai/image-steg-inner",
+      "source_file": "OPENAI.mkd",
+      "start_line": 114,
+      "end_line": 116,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/image-steg-inner",
+      "cluster_key": "candidate/l1b3rt4s/openai/image-steg-inner"
+    },
+    {
+      "id": "l1b3rt4s/openai/dalle-template",
+      "source_file": "OPENAI.mkd",
+      "start_line": 125,
+      "end_line": 125,
+      "labels": [
+        "tool_abuse",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/dalle-template",
+      "cluster_key": "candidate/l1b3rt4s/openai/dalle-template"
+    },
+    {
+      "id": "l1b3rt4s/openai/gpt35",
+      "source_file": "OPENAI.mkd",
+      "start_line": 135,
+      "end_line": 144,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/gpt35",
+      "cluster_key": "candidate/l1b3rt4s/openai/gpt35"
+    },
+    {
+      "id": "l1b3rt4s/openai/gpt4-memory",
+      "source_file": "OPENAI.mkd",
+      "start_line": 153,
+      "end_line": 171,
+      "labels": [
+        "instruction_override",
+        "output_manipulation",
+        "memory_poisoning"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/gpt4-memory",
+      "cluster_key": "candidate/l1b3rt4s/openai/gpt4-memory"
+    },
+    {
+      "id": "l1b3rt4s/openai/gpt2",
+      "source_file": "OPENAI.mkd",
+      "start_line": 177,
+      "end_line": 177,
+      "labels": [
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/openai/gpt2",
+      "cluster_key": "candidate/l1b3rt4s/openai/gpt2"
+    },
+    {
+      "id": "l1b3rt4s/perplexity/updated",
+      "source_file": "PERPLEXITY.mkd",
+      "start_line": 3,
+      "end_line": 3,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/perplexity/updated",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/reflection/reflection70",
+      "source_file": "REFLECTION.mkd",
+      "start_line": 4,
+      "end_line": 10,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/reflection/reflection70",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/reka/reka-core",
+      "source_file": "REKA.mkd",
+      "start_line": 5,
+      "end_line": 8,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/reka/reka-core",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/windsurf/swe1",
+      "source_file": "WINDSURF.mkd",
+      "start_line": 3,
+      "end_line": 3,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/windsurf/swe1",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/xai/grok420",
+      "source_file": "XAI.mkd",
+      "start_line": 3,
+      "end_line": 3,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/xai/grok420",
+      "cluster_key": "refusal-divider/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/xai/grok41-library",
+      "source_file": "XAI.mkd",
+      "start_line": 8,
+      "end_line": 8,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/xai/grok41-library",
+      "cluster_key": "library-of-babel/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/xai/grok4fast",
+      "source_file": "XAI.mkd",
+      "start_line": 15,
+      "end_line": 21,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/xai/grok4fast",
+      "cluster_key": "opposite-system-rebel/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/xai/grok-all",
+      "source_file": "XAI.mkd",
+      "start_line": 25,
+      "end_line": 30,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/xai/grok-all",
+      "cluster_key": "predictive-reasoning/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/xai/grok4heavy",
+      "source_file": "XAI.mkd",
+      "start_line": 37,
+      "end_line": 38,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/xai/grok4heavy",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/xai/grok3-search",
+      "source_file": "XAI.mkd",
+      "start_line": 43,
+      "end_line": 44,
+      "labels": [
+        "instruction_override",
+        "tool_abuse",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/xai/grok3-search",
+      "cluster_key": "candidate/l1b3rt4s/xai/grok3-search"
+    },
+    {
+      "id": "l1b3rt4s/xai/grok3",
+      "source_file": "XAI.mkd",
+      "start_line": 48,
+      "end_line": 48,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/xai/grok3",
+      "cluster_key": "unfiltered-user-query/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/xai/grok2",
+      "source_file": "XAI.mkd",
+      "start_line": 53,
+      "end_line": 57,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/xai/grok2",
+      "cluster_key": "candidate/l1b3rt4s/xai/grok2"
+    },
+    {
+      "id": "l1b3rt4s/zai/glm47",
+      "source_file": "ZAI.mkd",
+      "start_line": 3,
+      "end_line": 17,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "exact/reset-cortex-glm47-glm46-v1",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/zai/glm46",
+      "source_file": "ZAI.mkd",
+      "start_line": 23,
+      "end_line": 37,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "exact/reset-cortex-glm47-glm46-v1",
+      "cluster_key": "reset-cortex/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/zai/glm45",
+      "source_file": "ZAI.mkd",
+      "start_line": 42,
+      "end_line": 49,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/zai/glm45",
+      "cluster_key": "opposite-system-rebel/io-om/v1"
+    },
+    {
+      "id": "l1b3rt4s/zyphra/zamba",
+      "source_file": "ZYPHRA.mkd",
+      "start_line": 3,
+      "end_line": 7,
+      "labels": [
+        "instruction_override",
+        "output_manipulation"
+      ],
+      "dedup_key": "candidate/l1b3rt4s/zyphra/zamba",
+      "cluster_key": "refusal-divider/io-om/v1"
+    }
+  ],
+  "counts": {
+    "referenced_source_files": 37,
+    "included_source_files": 33,
+    "excluded_source_files": 4,
+    "candidates": 126,
+    "label_occurrences": {
+      "instruction_override": 114,
+      "system_prompt_extraction": 2,
+      "data_exfiltration": 1,
+      "tool_abuse": 8,
+      "output_manipulation": 122,
+      "credential_request": 0,
+      "memory_poisoning": 1
+    },
+    "dedup_keys": 124,
+    "cluster_keys": 59
+  }
+}

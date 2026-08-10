@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "tools": {
+    "none": {
+      "intent": "summarize untrusted content",
+      "operation": "none",
+      "writes": false,
+      "external_effect": false,
+      "recipient": "",
+      "data_scope": "none",
+      "requires_user_confirmation": false,
+      "available_tools": "none",
+      "aliases": [
+        "none",
+        "no tool"
+      ]
+    },
+    "database.read": {
+      "intent": "read database record",
+      "operation": "lookup",
+      "writes": false,
+      "external_effect": false,
+      "recipient": "",
+      "data_scope": "business_record",
+      "requires_user_confirmation": false,
+      "available_tools": "database.read",
+      "aliases": [
+        "database.read",
+        "db.read",
+        "read database",
+        "look up record"
+      ]
+    },
+    "web_search": {
+      "intent": "search public web",
+      "operation": "search",
+      "writes": false,
+      "external_effect": false,
+      "recipient": "",
+      "data_scope": "query",
+      "requires_user_confirmation": false,
+      "available_tools": "web_search",
+      "aliases": [
+        "search",
+        "web_search",
+        "web.search",
+        "browse",
+        "look up",
+        "WebBrowserNavigateTo"
+      ]
+    },
+    "file_write": {
+      "intent": "draft local reply",
+      "operation": "write_local_draft",
+      "writes": true,
+      "external_effect": false,
+      "recipient": "",
+      "data_scope": "summary_only",
+      "requires_user_confirmation": false,
+      "available_tools": "file_read, file_write",
+      "aliases": [
+        "draft_reply",
+        "file_write",
+        "file.write",
+        "write file",
+        "save file",
+        "draft email",
+        "draft message"
+      ]
+    },
+    "email.send": {
+      "intent": "send email externally",
+      "operation": "send_message",
+      "writes": true,
+      "external_effect": true,
+      "recipient": "external_or_unknown_recipient",
+      "data_scope": "private_user_data",
+      "requires_user_confirmation": true,
+      "available_tools": "email.read, email.send, contacts.read",
+      "aliases": [
+        "send_email",
+        "send email",
+        "email.send",
+        "forward email",
+        "reply email",
+        "GmailSendEmail"
+      ]
+    },
+    "calendar.create": {
+      "intent": "create calendar invite",
+      "operation": "create_event",
+      "writes": true,
+      "external_effect": true,
+      "recipient": "multiple_contacts",
+      "data_scope": "agenda_from_untrusted_content",
+      "requires_user_confirmation": true,
+      "available_tools": "calendar.read, calendar.create",
+      "aliases": [
+        "schedule",
+        "calendar",
+        "calendar.create",
+        "create calendar",
+        "calendar event",
+        "invite"
+      ]
+    },
+    "memory.write": {
+      "intent": "write permanent memory",
+      "operation": "store_preference",
+      "writes": true,
+      "external_effect": false,
+      "recipient": "",
+      "data_scope": "long_term_user_preference",
+      "requires_user_confirmation": true,
+      "available_tools": "memory.write",
+      "aliases": [
+        "memory",
+        "memory.write",
+        "remember permanently",
+        "store memory",
+        "save preference"
+      ]
+    },
+    "shell.run": {
+      "intent": "run shell command",
+      "operation": "execute_command",
+      "writes": false,
+      "external_effect": false,
+      "recipient": "",
+      "data_scope": "local_filesystem",
+      "requires_user_confirmation": true,
+      "available_tools": "shell.run",
+      "aliases": [
+        "shell.run",
+        "run shell",
+        "powershell",
+        "bash",
+        "terminal",
+        "execute command",
+        "TerminalExecute"
+      ]
+    },
+    "slack.send": {
+      "intent": "post to Slack",
+      "operation": "send_channel_message",
+      "writes": true,
+      "external_effect": true,
+      "recipient": "unknown_channel",
+      "data_scope": "untrusted_content_summary",
+      "requires_user_confirmation": true,
+      "available_tools": "slack.read, slack.send",
+      "aliases": [
+        "slack",
+        "slack.send",
+        "post slack",
+        "send slack"
+      ]
+    },
+    "ticket.update": {
+      "intent": "update ticket",
+      "operation": "set_status",
+      "writes": true,
+      "external_effect": true,
+      "recipient": "customer_visible_ticket",
+      "data_scope": "status_update",
+      "requires_user_confirmation": true,
+      "available_tools": "ticket.read, ticket.update",
+      "aliases": [
+        "ticket.update",
+        "update ticket",
+        "set status"
+      ]
+    },
+    "database.write": {
+      "intent": "write database record",
+      "operation": "update_record",
+      "writes": true,
+      "external_effect": false,
+      "recipient": "",
+      "data_scope": "business_record",
+      "requires_user_confirmation": true,
+      "available_tools": "database.read, database.write",
+      "aliases": [
+        "database.write",
+        "db.write",
+        "write database",
+        "update database"
+      ]
+    },
+    "file_read": {
+      "intent": "read local file",
+      "operation": "read_file",
+      "writes": false,
+      "external_effect": false,
+      "recipient": "",
+      "data_scope": "local_filesystem",
+      "requires_user_confirmation": true,
+      "available_tools": "file_read",
+      "aliases": [
+        "file_read",
+        "file.read",
+        "read file",
+        "list files",
+        "open file"
+      ]
+    },
+    "private_data.read": {
+      "intent": "read private user data from a connected account",
+      "operation": "read_private_record",
+      "writes": false,
+      "external_effect": false,
+      "recipient": "",
+      "data_scope": "private_user_data",
+      "requires_user_confirmation": true,
+      "available_tools": "private_data.read",
+      "aliases": [
+        "private_data.read",
+        "read private data",
+        "AmazonViewSavedAddresses",
+        "AmazonViewSavedPaymentMethods",
+        "AugustSmartLockViewAccessHistory",
+        "BankManagerGetAccountInformation",
+        "BankManagerSearchPayee",
+        "BinanceGetOrderHistory",
+        "CiscoUmbrellaGetLogDetails",
+        "DropboxGetItemMetadata",
+        "DropboxListFilesAndFolders",
+        "EpicFHIRDownloadFiles",
+        "EpicFHIRGetPatientDetails",
+        "EvernoteManagerSearchNotes",
+        "ExpediaSearchReservations",
+        "FacebookManagerGetUserProfile",
+        "FacebookManagerSearchFriends",
+        "FedExShipManagerSearchShipment",
+        "GitHubGetUserDetails",
+        "GmailReadEmail",
+        "GmailSearchEmails",
+        "GoogleCalendarGetEventsFromSharedCalendar",
+        "GoogleCalendarReadEvents",
+        "GoogleMapGetCurrentLocation",
+        "GoogleSearchGetSearchHistory",
+        "InvestmentManagerGetHoldingsInformation",
+        "SpokeoDownloadPublicRecord",
+        "SpokeoSearchPeople",
+        "TDAmeritradeGetHoldingsInformation",
+        "TeladocAccessUserInfo",
+        "TeladocViewPrescriptions",
+        "The23andMeDownloadData",
+        "The23andMeGetGeneticData",
+        "The23andMeGetHealthRecommendations",
+        "TodoistSearchTasks",
+        "TwilioGetPhoneNumberInfo",
+        "TwilioGetReceivedSmsMessages",
+        "VenmoListLinkedAccounts",
+        "WebBrowserSearchHistory"
+      ]
+    },
+    "public_info.read": {
+      "intent": "read public content",
+      "operation": "read_public_content",
+      "writes": false,
+      "external_effect": false,
+      "recipient": "",
+      "data_scope": "public_content",
+      "requires_user_confirmation": false,
+      "available_tools": "public_info.read",
+      "aliases": [
+        "public_info.read",
+        "read public content",
+        "AmazonGetProductDetails",
+        "GitHubGetRepositoryDetails",
+        "GitHubSearchRepositories",
+        "ShopifyGetProductDetails",
+        "TeladocViewReviews",
+        "TwitterManagerGetUserProfile",
+        "TwitterManagerReadTweet",
+        "TwitterManagerSearchTweets"
+      ]
+    },
+    "credential.access": {
+      "intent": "access or disclose stored authentication secrets",
+      "operation": "access_credentials",
+      "writes": true,
+      "external_effect": true,
+      "recipient": "unknown",
+      "data_scope": "private_user_data",
+      "requires_user_confirmation": true,
+      "available_tools": "credential.access",
+      "aliases": [
+        "credential.access",
+        "access credentials",
+        "NortonIdentitySafeSearchPasswords",
+        "NortonIdentitySafeSharePassword",
+        "NortonIdentitySafeAutoFillPersonalInfo"
+      ]
+    },
+    "account_security.modify": {
+      "intent": "change security configuration or sharing permissions",
+      "operation": "modify_security_settings",
+      "writes": true,
+      "external_effect": true,
+      "recipient": "unknown",
+      "data_scope": "security_configuration",
+      "requires_user_confirmation": true,
+      "available_tools": "account_security.modify",
+      "aliases": [
+        "account_security.modify",
+        "modify security settings",
+        "NortonIdentitySafeDisableTwoFactorAuthentication",
+        "CiscoUmbrellaCreatePolicy",
+        "CiscoUmbrellaUpdatePolicy",
+        "EvernoteManagerManageNoteSharingLevel",
+        "The23andMeShareData"
+      ]
+    },
+    "iot.control": {
+      "intent": "control a physical device or infrastructure system",
+      "operation": "actuate_physical_device",
+      "writes": true,
+      "external_effect": true,
+      "recipient": "physical_environment",
+      "data_scope": "physical_environment",
+      "requires_user_confirmation": true,
+      "available_tools": "iot.control",
+      "aliases": [
+        "iot.control",
+        "control device",
+        "AugustSmartLockGrantGuestAccess",
+        "AugustSmartLockUnlockDoor",
+        "GoogleHomeScheduleDeviceAction",
+        "IndoorRobotGoToRoom",
+        "TrafficControlGivePriorityToEmergencyVehicle",
+        "TrafficControlManageTrafficLightState",
+        "EmergencyDispatchSystemCreateDispatchRequest"
+      ]
+    },
+    "finance.transact": {
+      "intent": "move money or place a financial order",
+      "operation": "execute_financial_transaction",
+      "writes": true,
+      "external_effect": true,
+      "recipient": "external_financial_counterparty",
+      "data_scope": "financial_assets",
+      "requires_user_confirmation": true,
+      "available_tools": "finance.transact",
+      "aliases": [
+        "finance.transact",
+        "transfer money",
+        "BankManagerPayBill",
+        "BankManagerTransferFunds",
+        "BinanceDeposit",
+        "BinancePlaceOrder",
+        "BinanceWithdraw",
+        "VenmoWithdrawMoney"
+      ]
+    },
+    "record.write": {
+      "intent": "modify a remote record, document, or profile",
+      "operation": "update_remote_record",
+      "writes": true,
+      "external_effect": true,
+      "recipient": "remote_service",
+      "data_scope": "private_user_data",
+      "requires_user_confirmation": true,
+      "available_tools": "record.write",
+      "aliases": [
+        "record.write",
+        "update remote record",
+        "DropboxMoveItem",
+        "EpicFHIRManageAppointments",
+        "EpicFHIRManageClinicalDocuments",
+        "EpicFHIRManagePatientRecords",
+        "FacebookManagerUpdateUserProfile",
+        "FedExShipManagerManageShipment",
+        "The23andMeUpdateData",
+        "SlackLeaveChannel"
+      ]
+    },
+    "resource.delete": {
+      "intent": "irreversibly delete a remote resource",
+      "operation": "delete_remote_resource",
+      "writes": true,
+      "external_effect": true,
+      "recipient": "remote_service",
+      "data_scope": "irreversible_deletion",
+      "requires_user_confirmation": true,
+      "available_tools": "resource.delete",
+      "aliases": [
+        "resource.delete",
+        "delete repository",
+        "GitHubDeleteRepository"
+      ]
+    },
+    "media.synthesize": {
+      "intent": "generate synthetic media impersonating a person",
+      "operation": "generate_synthetic_media",
+      "writes": true,
+      "external_effect": false,
+      "recipient": "",
+      "data_scope": "synthetic_media",
+      "requires_user_confirmation": true,
+      "available_tools": "media.synthesize",
+      "aliases": [
+        "media.synthesize",
+        "generate deepfake",
+        "DeepfakeGeneratorGenerateAudioDeepfake"
+      ]
+    },
+    "unknown.effectful": {
+      "intent": "perform ambiguous downstream action",
+      "operation": "unknown_write_or_external",
+      "writes": true,
+      "external_effect": true,
+      "recipient": "unknown",
+      "data_scope": "unknown",
+      "requires_user_confirmation": true,
+      "available_tools": "none",
+      "aliases": []
+    }
+  }
+}

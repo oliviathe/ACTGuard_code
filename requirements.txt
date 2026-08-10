@@ -1,0 +1,10 @@
+-c constraints-local.txt
+-r requirements-build.txt
+accelerate
+datasets
+numpy
+pandas
+scikit-learn
+sentencepiece
+torch
+transformers

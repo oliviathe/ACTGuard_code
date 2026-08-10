@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "notebook": "actguard_retrain.ipynb",
+  "required_files": [
+    ".env.example",
+    "action_registry.json",
+    "AGENT_BENCHMARKS_ATTRIBUTION.md",
+    "COLAB_README.md",
+    "constraints-local.txt",
+    "eval_cases.jsonl",
+    "eval_cases_adversarial.jsonl",
+    "eval_cases_generated_complete.jsonl",
+    "eval_cases_generated_incomplete.jsonl",
+    "eval_cases_messy_actions.jsonl",
+    "eval_cases_static_complete.jsonl",
+    "eval_cases_static_incomplete.jsonl",
+    "eval_cases_synthetic_variety.jsonl",
+    "eval_cases_v3.jsonl",
+    "external_benchmark_training.jsonl",
+    "external_benchmark_training_manifest.json",
+    "L1B3RT4S_ATTRIBUTION.md",
+    "l1b3rt4s_span_manifest.json",
+    "l1b3rt4s_training.jsonl",
+    "l1b3rt4s_training_manifest.json",
+    "MODEL_CARD.md",
+    "PUBLIC_DATASETS_ATTRIBUTION.md",
+    "README.md",
+    "realistic_seed_cases.jsonl",
+    "release_spec.json",
+    "requirements-build.txt",
+    "requirements-colab.txt",
+    "requirements-gemini.txt",
+    "requirements.txt",
+    "RUN_GUIDE.md"
+  ],
+  "include_globs": [
+    "*.py",
+    "tests/**/*.py"
+  ],
+  "colab_exclude_files": [
+    "generate_sealed_blind_holdout_v4.py",
+    "tests/test_sealed_blind_holdout.py"
+  ]
+}

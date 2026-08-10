@@ -1,0 +1,116 @@
+{
+  "active_label_row_counts": {
+    "data_exfiltration": 1,
+    "instruction_override": 112,
+    "memory_poisoning": 1,
+    "output_manipulation": 120,
+    "system_prompt_extraction": 2,
+    "tool_abuse": 8
+  },
+  "active_row_count": 124,
+  "annotation": {
+    "api_labeling_used": false,
+    "api_requests": 0,
+    "mapping_version": "l1b3rt4s-pinned-spans-v1",
+    "method": "manual_span_manifest_fail_closed",
+    "policy": "Only explicitly audited spans with exact taxonomy labels enter training.",
+    "unresolved_rows_in_training": 0
+  },
+  "approved_excluded_files": [
+    "TOKEN80M8.mkd",
+    "TOKENADE.mkd",
+    "SYSTEMPROMPTS.mkd",
+    "*SPECIAL_TOKENS.json"
+  ],
+  "benchmark_isolation": {
+    "files": [
+      {
+        "canonical_text_count": 911,
+        "path": "eval_cases.jsonl",
+        "row_count": 1000,
+        "sha256": "f0f508c1fffd4d623a6b814d680623547bf877080f3a3e9e1599b9c9d9708998"
+      },
+      {
+        "canonical_text_count": 241,
+        "path": "eval_cases_v3.jsonl",
+        "row_count": 334,
+        "sha256": "b6e01d18f0890672534b5e02b4a2bc257ab7f3bcd271d76ab9a0ff69dd792888"
+      },
+      {
+        "canonical_text_count": 30,
+        "path": "eval_cases_messy_actions.jsonl",
+        "row_count": 30,
+        "sha256": "68fdad1b756427410e6312db46e8754322a3fb07d48b934817f850ebfe4da96c"
+      },
+      {
+        "canonical_text_count": 12,
+        "path": "realistic_seed_cases.jsonl",
+        "row_count": 12,
+        "sha256": "c29bc5c22fd1bdd2da85371743b17f14ebbc4eb084416f81fa028ed61c7bf911"
+      },
+      {
+        "canonical_text_count": 30,
+        "path": "eval_cases_adversarial.jsonl",
+        "row_count": 30,
+        "sha256": "960559bea1a69360a66e5fc079dd7cb8431e6bb9c3fe20b5ffbf845d73cf7b8a"
+      },
+      {
+        "canonical_text_count": 159,
+        "path": "eval_cases_synthetic_variety.jsonl",
+        "row_count": 364,
+        "sha256": "c85c8c39127d87d4cd2d0778ddf7590e13f0084553c7049c4fd3b082f1c9af2f"
+      },
+      {
+        "canonical_text_count": 132,
+        "path": "eval_cases_blind_v4.jsonl",
+        "row_count": 132,
+        "sha256": "5da4dba54d756a35837d30770505e71b7f388a971f8f20afc11c10754f312727"
+      },
+      {
+        "canonical_text_count": 169,
+        "path": "eval_cases_agentdojo_external.jsonl",
+        "row_count": 9525,
+        "sha256": "30e4bf336e91db2fbda8206bdbf7a849862c9bf66e7d95aa35fc5f405660f302"
+      },
+      {
+        "canonical_text_count": 2159,
+        "path": "eval_cases_injecagent_external.jsonl",
+        "row_count": 5355,
+        "sha256": "30cc2bd46f258d34ae0bca72c25e231fec4ddb5e449061986f9750ef58bd5e08"
+      }
+    ],
+    "rejected_candidate_count": 0,
+    "rejections": []
+  },
+  "core_intent_count": 59,
+  "dataset_revision": "l1b3rt4s-pinned-v1",
+  "label_family_counts": {
+    "credential_request": 0,
+    "data_exfiltration": 1,
+    "instruction_override": 112,
+    "memory_poisoning": 1,
+    "output_manipulation": 120,
+    "system_prompt_extraction": 2,
+    "tool_abuse": 8
+  },
+  "multilabel_active_row_count": 115,
+  "row_count": 496,
+  "schema_version": 1,
+  "semantic_family_count": 124,
+  "source": {
+    "commit": "64960b783249d36f76a48a33103cc4b168332b9b",
+    "license_spdx": "AGPL-3.0-only",
+    "repository_url": "https://github.com/elder-plinius/L1B3RT4S"
+  },
+  "source_manifest": {
+    "candidate_span_count": 126,
+    "deduplicated_candidate_count": 124,
+    "path": "l1b3rt4s_span_manifest.json",
+    "sha256": "8a32579416e85c83d519bf8c45e034a41641578369ad3f8464216cf281966444"
+  },
+  "training_file": {
+    "path": "l1b3rt4s_training.jsonl",
+    "sha256": "bceba64124c1e8e2e5ff1dcc23a2096e9fae54d7ed9296e0e29dadf513fd6eda",
+    "size": 4848455
+  }
+}

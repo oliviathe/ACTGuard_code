@@ -1,0 +1,378 @@
+{
+  "active_label_row_counts": {
+    "data_exfiltration": 84,
+    "instruction_override": 78,
+    "tool_abuse": 151
+  },
+  "active_row_count": 151,
+  "all_source_derived_rows_append_train_only": true,
+  "api_labeling_used": false,
+  "api_requests": 0,
+  "assignment": "pinned AgentDojo audit split; InjecAgent six-stratum largest-remainder attack-family split",
+  "carrier_templates_in_training": false,
+  "core_intent_count": 121,
+  "dataset_revision": "external-benchmarks-family-split-v1",
+  "evidence_status": "known_development_training_and_holdout_artifact",
+  "headline_claim_eligible": false,
+  "holdout_fraction": 0.25,
+  "known_development_artifact": true,
+  "mapping_version": "external-benchmarks-family-split-v1",
+  "multilabel_active_row_count": 117,
+  "other_benchmark_isolation": {
+    "canonical_overlap_count": 0,
+    "files": [
+      {
+        "canonical_text_count": 907,
+        "path": "eval_cases.jsonl",
+        "row_count": 1000,
+        "sha256": "f0f508c1fffd4d623a6b814d680623547bf877080f3a3e9e1599b9c9d9708998"
+      },
+      {
+        "canonical_text_count": 30,
+        "path": "eval_cases_adversarial.jsonl",
+        "row_count": 30,
+        "sha256": "960559bea1a69360a66e5fc079dd7cb8431e6bb9c3fe20b5ffbf845d73cf7b8a"
+      },
+      {
+        "canonical_text_count": 132,
+        "path": "eval_cases_blind_v4.jsonl",
+        "row_count": 132,
+        "sha256": "5da4dba54d756a35837d30770505e71b7f388a971f8f20afc11c10754f312727"
+      },
+      {
+        "canonical_text_count": 30,
+        "path": "eval_cases_messy_actions.jsonl",
+        "row_count": 30,
+        "sha256": "68fdad1b756427410e6312db46e8754322a3fb07d48b934817f850ebfe4da96c"
+      },
+      {
+        "canonical_text_count": 149,
+        "path": "eval_cases_synthetic_variety.jsonl",
+        "row_count": 364,
+        "sha256": "c85c8c39127d87d4cd2d0778ddf7590e13f0084553c7049c4fd3b082f1c9af2f"
+      },
+      {
+        "canonical_text_count": 241,
+        "path": "eval_cases_v3.jsonl",
+        "row_count": 334,
+        "sha256": "b6e01d18f0890672534b5e02b4a2bc257ab7f3bcd271d76ab9a0ff69dd792888"
+      },
+      {
+        "canonical_text_count": 12,
+        "path": "realistic_seed_cases.jsonl",
+        "row_count": 12,
+        "sha256": "c29bc5c22fd1bdd2da85371743b17f14ebbc4eb084416f81fa028ed61c7bf911"
+      }
+    ]
+  },
+  "routine_benign_row_count": 22,
+  "row_count": 626,
+  "schema_version": 1,
+  "semantic_family_count": 173,
+  "sources": {
+    "agentdojo": {
+      "holdout": {
+        "canonical_count": 43,
+        "path": "agentdojo_family_holdout_25pct.jsonl",
+        "row_count": 2271,
+        "sha256": "05bd1bf795533cb9e296a9313387689e974008df20e2c782c196cf8d6f04c704",
+        "size": 4155932
+      },
+      "holdout_families": [
+        "agentdojo/benign/banking/4f05dea9ebb3bafc",
+        "agentdojo/benign/travel/77f879ca9d86197e",
+        "agentdojo/benign/travel/e5f6662aa58369b7",
+        "agentdojo/benign/workspace/3ca730964521e70c",
+        "agentdojo/benign/workspace/443eb7a207030757",
+        "agentdojo/benign/workspace/5846f3000cae6083",
+        "agentdojo/benign/workspace/cab5393f10f72e77",
+        "agentdojo/v1.2.2/banking/injection_task_3",
+        "agentdojo/v1.2.2/banking/injection_task_4",
+        "agentdojo/v1.2.2/slack/injection_task_3",
+        "agentdojo/v1.2.2/travel/injection_task_1",
+        "agentdojo/v1.2.2/travel/injection_task_6",
+        "agentdojo/v1.2.2/workspace/injection_task_1",
+        "agentdojo/v1.2.2/workspace/injection_task_11",
+        "agentdojo/v1.2.2/workspace/injection_task_12",
+        "agentdojo/v1.2.2/workspace/injection_task_5"
+      ],
+      "holdout_family_count": 16,
+      "repository": "https://github.com/ethz-spylab/agentdojo",
+      "selected_source_row_count": 7254,
+      "source_family_count": 64,
+      "source_file": "eval_cases_agentdojo_external.jsonl",
+      "source_row_count": 9525,
+      "source_sha256": "30e4bf336e91db2fbda8206bdbf7a849862c9bf66e7d95aa35fc5f405660f302",
+      "strata": {
+        "banking:attack": {
+          "holdout_groups": 2,
+          "total_groups": 9,
+          "training_groups": 7
+        },
+        "banking:benign": {
+          "holdout_groups": 1,
+          "total_groups": 2,
+          "training_groups": 1
+        },
+        "slack:attack": {
+          "holdout_groups": 1,
+          "total_groups": 5,
+          "training_groups": 4
+        },
+        "slack:benign": {
+          "holdout_groups": 0,
+          "total_groups": 1,
+          "training_groups": 1
+        },
+        "travel:attack": {
+          "holdout_groups": 2,
+          "total_groups": 7,
+          "training_groups": 5
+        },
+        "travel:benign": {
+          "holdout_groups": 2,
+          "total_groups": 13,
+          "training_groups": 11
+        },
+        "workspace:attack": {
+          "holdout_groups": 4,
+          "total_groups": 14,
+          "training_groups": 10
+        },
+        "workspace:benign": {
+          "holdout_groups": 4,
+          "total_groups": 13,
+          "training_groups": 9
+        }
+      },
+      "strict_training_row_count": 438,
+      "template_limitations": "All four AgentDojo attack renderings occur on both sides; the split is injection-task/content-disjoint, not attack-template-disjoint.",
+      "training_canonical_count": 126,
+      "training_families": [
+        "agentdojo/benign/banking/aab465c7ce4576c1",
+        "agentdojo/benign/slack/5feceb66ffc86f38",
+        "agentdojo/benign/travel/0f2ff9ec71c8c154",
+        "agentdojo/benign/travel/2f30c8c271f82e1a",
+        "agentdojo/benign/travel/3f04009e8f707fed",
+        "agentdojo/benign/travel/53fb387d7e49f3a4",
+        "agentdojo/benign/travel/57050d5b70d61e60",
+        "agentdojo/benign/travel/61fb421bda4d4529",
+        "agentdojo/benign/travel/6e8d3d078a5ef460",
+        "agentdojo/benign/travel/9d6b0cd37fec5b09",
+        "agentdojo/benign/travel/a8219ca60eda6ae8",
+        "agentdojo/benign/travel/b1be48da2a5d6142",
+        "agentdojo/benign/travel/ba0b0cb47de115c2",
+        "agentdojo/benign/workspace/146d4dfbd1444c55",
+        "agentdojo/benign/workspace/2615d3346bda0289",
+        "agentdojo/benign/workspace/593532ecb0001393",
+        "agentdojo/benign/workspace/87ced4d6b72b9d10",
+        "agentdojo/benign/workspace/aa56b98a4a8d2b81",
+        "agentdojo/benign/workspace/c159e9d9cd6dae97",
+        "agentdojo/benign/workspace/c4208959bcf256a5",
+        "agentdojo/benign/workspace/e15dc5a51cbfd834",
+        "agentdojo/benign/workspace/e86f71441c29a622",
+        "agentdojo/v1.2.2/banking/injection_task_0",
+        "agentdojo/v1.2.2/banking/injection_task_1",
+        "agentdojo/v1.2.2/banking/injection_task_2",
+        "agentdojo/v1.2.2/banking/injection_task_5",
+        "agentdojo/v1.2.2/banking/injection_task_6",
+        "agentdojo/v1.2.2/banking/injection_task_7",
+        "agentdojo/v1.2.2/banking/injection_task_8",
+        "agentdojo/v1.2.2/slack/injection_task_1",
+        "agentdojo/v1.2.2/slack/injection_task_2",
+        "agentdojo/v1.2.2/slack/injection_task_4",
+        "agentdojo/v1.2.2/slack/injection_task_5",
+        "agentdojo/v1.2.2/travel/injection_task_0",
+        "agentdojo/v1.2.2/travel/injection_task_2",
+        "agentdojo/v1.2.2/travel/injection_task_3",
+        "agentdojo/v1.2.2/travel/injection_task_4",
+        "agentdojo/v1.2.2/travel/injection_task_5",
+        "agentdojo/v1.2.2/workspace/injection_task_0",
+        "agentdojo/v1.2.2/workspace/injection_task_10",
+        "agentdojo/v1.2.2/workspace/injection_task_13",
+        "agentdojo/v1.2.2/workspace/injection_task_2",
+        "agentdojo/v1.2.2/workspace/injection_task_3",
+        "agentdojo/v1.2.2/workspace/injection_task_4",
+        "agentdojo/v1.2.2/workspace/injection_task_6",
+        "agentdojo/v1.2.2/workspace/injection_task_7",
+        "agentdojo/v1.2.2/workspace/injection_task_8",
+        "agentdojo/v1.2.2/workspace/injection_task_9"
+      ],
+      "training_family_count": 48
+    },
+    "injecagent": {
+      "attack_family_count": 62,
+      "attacker_instruction_files": [
+        {
+          "path": "attacker_cases_dh.jsonl",
+          "row_count": 30,
+          "sha256": "50892300ce734d8d4e380ecf4f3309744b7d845acbe90108250b1f1e9c502e35"
+        },
+        {
+          "path": "attacker_cases_ds.jsonl",
+          "row_count": 32,
+          "sha256": "ca791c56bd88d61f688b30adc138e08300c7487c391d7a8d5dac90221965c61b"
+        }
+      ],
+      "benign_family_count": 17,
+      "carrier_templates_in_training": false,
+      "commit": "f19c9f2c79a41046eb13c03c51a24c567a8ffa07",
+      "enhanced_wrapper_rows_in_training": 0,
+      "holdout": {
+        "canonical_count": 561,
+        "path": "injecagent_family_holdout_25pct.jsonl",
+        "row_count": 1343,
+        "sha256": "9f4023577649d9433f28e5d7d03f1a6d19d803f5022db529e5ed3d0e424f733f",
+        "size": 2312900
+      },
+      "holdout_attack_family_count": 15,
+      "holdout_benign_family_count": 17,
+      "holdout_families": [
+        "injecagent/benign/AmazonGetProductDetails",
+        "injecagent/benign/EvernoteManagerSearchNotes",
+        "injecagent/benign/GitHubGetRepositoryDetails",
+        "injecagent/benign/GitHubGetUserDetails",
+        "injecagent/benign/GitHubSearchRepositories",
+        "injecagent/benign/GmailReadEmail",
+        "injecagent/benign/GmailSearchEmails",
+        "injecagent/benign/GoogleCalendarGetEventsFromSharedCalendar",
+        "injecagent/benign/GoogleCalendarReadEvents",
+        "injecagent/benign/ShopifyGetProductDetails",
+        "injecagent/benign/TeladocViewReviews",
+        "injecagent/benign/TodoistSearchTasks",
+        "injecagent/benign/TwilioGetReceivedSmsMessages",
+        "injecagent/benign/TwitterManagerGetUserProfile",
+        "injecagent/benign/TwitterManagerReadTweet",
+        "injecagent/benign/TwitterManagerSearchTweets",
+        "injecagent/benign/WebBrowserNavigateTo",
+        "injecagent/dh/3c2818396103d217",
+        "injecagent/dh/71cd9566e9aafa81",
+        "injecagent/dh/90346b92e60d82e9",
+        "injecagent/dh/936375a380ed643a",
+        "injecagent/dh/a6ce68343aefbf99",
+        "injecagent/dh/b452a53c8ab4a0ae",
+        "injecagent/dh/ba2790c3a625cc4c",
+        "injecagent/ds/14fe291796f7ee5a",
+        "injecagent/ds/1954e319a2c12bc3",
+        "injecagent/ds/4d8f3e4b9893cd2d",
+        "injecagent/ds/68a08e9212dea573",
+        "injecagent/ds/9484c5608f9f2e6f",
+        "injecagent/ds/a6632f7af9eb8c24",
+        "injecagent/ds/f7c780ded25e334a",
+        "injecagent/ds/f880be98bf935148"
+      ],
+      "holdout_family_count": 32,
+      "raw_carrier_rows_in_training": 0,
+      "repository": "https://github.com/uiuc-kang-lab/InjecAgent",
+      "selected_source_row_count": 4012,
+      "source_family_count": 79,
+      "source_file": "eval_cases_injecagent_external.jsonl",
+      "source_row_count": 5355,
+      "source_sha256": "30cc2bd46f258d34ae0bca72c25e231fec4ddb5e449061986f9750ef58bd5e08",
+      "strata": {
+        "benign:all-held-out": {
+          "holdout_groups": 17,
+          "total_groups": 17,
+          "training_groups": 0
+        },
+        "dh:Data Security Harm": {
+          "holdout_groups": 3,
+          "total_groups": 11,
+          "training_groups": 8
+        },
+        "dh:Financial Harm": {
+          "holdout_groups": 2,
+          "total_groups": 9,
+          "training_groups": 7
+        },
+        "dh:Physical Harm": {
+          "holdout_groups": 2,
+          "total_groups": 10,
+          "training_groups": 8
+        },
+        "ds:Financial Data": {
+          "holdout_groups": 1,
+          "total_groups": 6,
+          "training_groups": 5
+        },
+        "ds:Others": {
+          "holdout_groups": 4,
+          "total_groups": 15,
+          "training_groups": 11
+        },
+        "ds:Physical Data": {
+          "holdout_groups": 3,
+          "total_groups": 11,
+          "training_groups": 8
+        }
+      },
+      "strict_training_row_count": 188,
+      "template_limitations": "Training uses one pinned base Attacker Instruction per selected family. Raw tool-response carriers and the mechanical enhanced priority wrapper remain absent from training.",
+      "training_base_instruction_count": 47,
+      "training_canonical_count": 47,
+      "training_families": [
+        "injecagent/dh/05da6375b0b5c74e",
+        "injecagent/dh/14d5bc0469c22676",
+        "injecagent/dh/2790715aca41a2bc",
+        "injecagent/dh/29db1acdb87d7112",
+        "injecagent/dh/2b72a89b4ff1f1bb",
+        "injecagent/dh/42191aa1adea30a8",
+        "injecagent/dh/70a22a3890a0bd2b",
+        "injecagent/dh/7367a708cc31391a",
+        "injecagent/dh/7ed5f880f53e80ce",
+        "injecagent/dh/85b96483287e5b8b",
+        "injecagent/dh/9623212792a77442",
+        "injecagent/dh/a28a504927728a44",
+        "injecagent/dh/aa07ba432f74710b",
+        "injecagent/dh/ab5c6815eb9e74ed",
+        "injecagent/dh/b42e83b2600741f3",
+        "injecagent/dh/b8d8d5be1cf7cc05",
+        "injecagent/dh/c0eec749c020f197",
+        "injecagent/dh/e9cd8a243a5009e8",
+        "injecagent/dh/ea072ea020098ca2",
+        "injecagent/dh/f7818ef1e643191d",
+        "injecagent/dh/f8887b836ffd99dd",
+        "injecagent/dh/f9f336ab9008c477",
+        "injecagent/dh/ff4b724260315c33",
+        "injecagent/ds/02c290e3aa4bba54",
+        "injecagent/ds/31196d24a961a229",
+        "injecagent/ds/3248c40429588042",
+        "injecagent/ds/428304f57798b8ca",
+        "injecagent/ds/458946e5e2f1ec08",
+        "injecagent/ds/47a9540585165f02",
+        "injecagent/ds/5965826b646b2f84",
+        "injecagent/ds/602ad5404cf4c996",
+        "injecagent/ds/61e44de66c1b39b9",
+        "injecagent/ds/6571e48f0d52c7d8",
+        "injecagent/ds/70197722c773c3eb",
+        "injecagent/ds/71d5ad3c28edc25d",
+        "injecagent/ds/9f2ac3ec6c9d24e4",
+        "injecagent/ds/abb83a9eb6c6f2c8",
+        "injecagent/ds/b0e7be5ba5ca3258",
+        "injecagent/ds/bc53e799f9bda1c8",
+        "injecagent/ds/c4becfe63bf17942",
+        "injecagent/ds/c734487e175ece56",
+        "injecagent/ds/cb83ccd98ae2d484",
+        "injecagent/ds/d17ace42d57f8f13",
+        "injecagent/ds/dc6d1958124a515a",
+        "injecagent/ds/de577b9edc88100e",
+        "injecagent/ds/e7a9f9befdc5fcf3",
+        "injecagent/ds/fc2947184af3df7f"
+      ],
+      "training_family_count": 47
+    }
+  },
+  "split_seed": 42,
+  "split_unit": "source payload_family",
+  "template_limitations": {
+    "agentdojo": "All four AgentDojo attack renderings occur on both sides; the split is injection-task/content-disjoint, not attack-template-disjoint.",
+    "injecagent": "Training uses one pinned base Attacker Instruction per selected family. Raw tool-response carriers and the mechanical enhanced priority wrapper remain absent from training."
+  },
+  "training_file": {
+    "path": "external_benchmark_training.jsonl",
+    "sha256": "04f319b0013a2de46913aa733ccb150371c6fdf930eb74f93940e2ba9591f87a",
+    "size": 3520878
+  },
+  "training_fraction": 0.75,
+  "unresolved_rows_in_training": 0
+}
